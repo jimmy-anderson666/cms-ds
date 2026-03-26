@@ -1,0 +1,14 @@
+﻿.next/types/validator.ts(42,39): error TS2307: Cannot find module '../../app/page.js' or its corresponding type declarations.
+.next/types/validator.ts(57,39): error TS2307: Cannot find module '../../app/layout.js' or its corresponding type declarations.
+src/app/(dashboard)/admin/editors/page.tsx(74,26): error TS2322: Type '{ children: Element; asChild: true; }' is not assignable to type 'IntrinsicAttributes & Props<unknown>'.
+  Property 'asChild' does not exist on type 'IntrinsicAttributes & Props<unknown>'.
+src/components/blog/BlogTable.tsx(113,42): error TS2322: Type '{ children: Element; asChild: true; }' is not assignable to type 'IntrinsicAttributes & Props<unknown>'.
+  Property 'asChild' does not exist on type 'IntrinsicAttributes & Props<unknown>'.
+src/components/blog/BlogTable.tsx(119,41): error TS2322: Type '{ children: Element; asChild: true; }' is not assignable to type 'IntrinsicAttributes & MenuItemProps & { inset?: boolean | undefined; variant?: "default" | "destructive" | undefined; }'.
+  Property 'asChild' does not exist on type 'IntrinsicAttributes & MenuItemProps & { inset?: boolean | undefined; variant?: "default" | "destructive" | undefined; }'.
+src/components/blog/BlogTable.tsx(126,45): error TS2322: Type '{ children: Element; asChild: true; }' is not assignable to type 'IntrinsicAttributes & Props<unknown>'.
+  Property 'asChild' does not exist on type 'IntrinsicAttributes & Props<unknown>'.
+src/components/layout/AppSidebar.tsx(73,17): error TS2322: Type '{ children: Element; asChild: true; isActive: boolean; tooltip: string; }' is not assignable to type 'IntrinsicAttributes & ClassAttributes<HTMLButtonElement> & ButtonHTMLAttributes<HTMLButtonElement> & { ...; } & { ...; } & VariantProps<...>'.
+  Property 'asChild' does not exist on type 'IntrinsicAttributes & ClassAttributes<HTMLButtonElement> & ButtonHTMLAttributes<HTMLButtonElement> & { ...; } & { ...; } & VariantProps<...>'.
+src/components/ui/dialog.tsx(69,17): error TS2322: Type '"icon-sm"' is not assignable to type '"default" | "icon" | "sm" | "lg" | null | undefined'.
+src/components/ui/sheet.tsx(69,17): error TS2322: Type '"icon-sm"' is not assignable to type '"default" | "icon" | "sm" | "lg" | null | undefined'.
