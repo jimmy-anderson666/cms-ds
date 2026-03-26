@@ -110,9 +110,4 @@ BlogSchema.pre('save', function () {
   }
 });
 
-// Delete cached model in dev to pick up schema changes
-if (process.env.NODE_ENV === 'development') {
-  delete mongoose.models.Blog;
-}
-
-export default mongoose.model<IBlog>('Blog', BlogSchema);
+export default (mongoose.models.Blog as mongoose.Model<IBlog>) || mongoose.model<IBlog>('Blog', BlogSchema);
